@@ -1,43 +1,45 @@
 const skills = [
     {
-        category: 'Data Analytics',
+        category: 'Core Java & Concepts',
         items: [
-            'SQL',
-            'Python (pandas, numpy, matplotlib, seaborn)',
-            'Power BI',
-            'IBM Cognos Analytics',
-            'Microsoft Excel',
+            'Java (Core Java)',
+            'Object-Oriented Programming (OOP)',
+            'Collections Framework',
+            'Exception Handling',
+            'Data Structures & Algorithms (Basics)',
         ],
     },
     {
-        category: 'Data Skills',
+        category: 'Database & Backend',
         items: [
-            'Data cleaning',
-            'ETL',
-            'Data wrangling',
-            'Statistical analysis',
-            'Data visualization',
-            'Dashboard design',
+            'SQL (MySQL)',
+            'Relational Database Design',
+            'CRUD Operations',
+            'Query Optimization',
+            'REST API Fundamentals',
         ],
     },
     {
-        category: 'Web & Tools',
+        category: 'Development & Web Tools',
         items: [
+            'Git & GitHub',
             'HTML, CSS, JavaScript',
             'React.js',
             'Node.js & MongoDB',
-            'Git & GitHub',
+            'Python',
         ],
     },
     {
-        category: 'Soft Skills',
+        category: 'Analytics & Productivity',
         items: [
-            'Analytical thinking',
-            'Data storytelling',
-            'Cross-functional collaboration',
-            'Attention to detail',
+            'IBM Cognos Analytics',
+            'Power BI',
+            'Microsoft Excel',
+            'Data Storytelling',
+            'Problem Solving',
         ],
     },
 ];
 
 export default skills;
+

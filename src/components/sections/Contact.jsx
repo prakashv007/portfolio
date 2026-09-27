@@ -48,15 +48,14 @@ const Contact = () => {
             <Container>
                 <SectionTitle
                     title="Contact"
-                    subtitle="I am actively seeking Data Analyst internship and entry-level opportunities. Let's connect and build data-driven solutions."
+                    subtitle="I am actively seeking Java Developer internship and entry-level software development opportunities. Let's connect and build reliable, scalable solutions."
                 />
                 <div className="contact__grid">
                     {/* Info side */}
                     <div>
                         <h3 className="contact__info-title">Let's Connect</h3>
                         <p className="contact__info-text">
-                            I'm always open to discussing new opportunities, interesting projects, or just having
-                            a chat about tech and data.
+                            I'm always open to discussing Java software development roles, collaborative projects, or exploring new technologies.
                         </p>
                         <div className="contact__info-items">
                             <div className="contact__info-item">
@@ -78,7 +77,7 @@ const Contact = () => {
                                 <div>
                                     <strong>Location</strong>
                                     <br />
-                                    Tamil Nadu, India
+                                    Thiruvarur, Tamil Nadu, India
                                 </div>
                             </div>
                             <div className="contact__info-item">

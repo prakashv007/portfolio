@@ -4,7 +4,7 @@ const education = [
         degree: 'B.Tech – Information Technology',
         college: 'Anjalai Ammal Mahalingam Engineering College',
         year: '2023 – 2027',
-        cgpa: 'CGPA: 8.25(until 5th semester)',
+        cgpa: 'CGPA: 8.28 (up to 6th semester)',
         highlights: [],
     },
     {
@@ -26,3 +26,4 @@ const education = [
 ];
 
 export default education;
+

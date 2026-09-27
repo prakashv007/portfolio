@@ -15,9 +15,9 @@ const Hero = () => {
                         <h1 className="hero__name">
                             Prakash V<span>.</span>
                         </h1>
-                        <h2 className="hero__role">Data Analyst & IT Student</h2>
+                        <h2 className="hero__role">Aspiring Java Developer & IT Student</h2>
                         <p className="hero__tagline">
-                            Transforming complex datasets into actionable business insights. Proficient in Python, SQL, and BI tools, with a focus on data storytelling and impactful visualizations.
+                            Strong foundation in Core Java, Object-Oriented Programming (OOP), and SQL. Passionate about designing robust architectures, clean exception handling, and data-informed software solutions.
                         </p>
                         <div className="hero__actions">
                             <Button variant="outline" href="#projects">

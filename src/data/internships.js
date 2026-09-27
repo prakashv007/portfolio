@@ -1,32 +1,47 @@
 const internships = [
     {
         id: 1,
-        company: 'Adroit Technologies (IBM Naan Mudhalvan)',
+        company: 'CodeAlpha',
+        role: 'Java Programming Intern',
+        duration: 'June 20, 2026 – July 20, 2026',
+        image: '/assets/java-intern.png',
+        responsibilities: [
+            'Completed task-based projects applying core Java concepts to build functional console applications',
+            'Developed a stock trading platform with buy/sell logic and portfolio tracking',
+            'Applied Object-Oriented Programming (OOP) and exception handling for modular, robust architecture',
+        ],
+        learnings:
+            'Gained hands-on proficiency in Core Java, OOP concepts, custom exception handling, and console-based application development.',
+    },
+    {
+        id: 2,
+        company: 'Adroit Technologies Innovative Solutions Pvt. Ltd',
         role: 'Data Analytics Intern',
         duration: 'March 2026 – April 2026',
         image: '/assets/adroit -internship.png',
         responsibilities: [
-            'Developed 3+ interactive dashboards in IBM Cognos Analytics for business intelligence reporting',
-            'Automated reporting frameworks, reducing manual effort by approximately 30%',
+            'Analyzed SpicePot Restaurant data using IBM Cognos Analytics across 25+ outlets',
+            'Identified 8.7% growth trend, $242K revenue, 12.32-minute average delivery time, and 8 PM peak-hour bottlenecks',
             'Collaborated on KPI tracking and data storytelling to support leadership decisions',
         ],
         learnings:
             'Gained hands-on expertise in IBM Cognos Analytics and BI reporting frameworks, focusing on actionable metrics and impact.',
     },
     {
-        id: 2,
-        company: '8Queens Software Technologies Private Limited',
-        role: 'Software Intern',
+        id: 3,
+        company: '8Queens Software Technologies Pvt. Ltd',
+        role: 'Full Stack Development Intern',
         duration: 'July 4, 2025 – July 18, 2025',
         image: '/assets/8queens-internship.jpg',
         responsibilities: [
-            'Participated in a 15-day agile sprint, gaining exposure to software development lifecycle',
-            'Collaborated with the development team on real-world projects and team workflows',
-            'Learned project management practices and team collaboration tools',
+            'Built responsive web pages using HTML, CSS, and JavaScript, following modern front-end development practices',
+            'Developed CRUD functionality using MySQL to support data storage and retrieval for the application',
+            'Participated in agile sprints, gaining exposure to software development lifecycle and team workflows',
         ],
         learnings:
-            'Gained knowledge in agile sprints, project workflows, and the importance of teamwork in development.',
+            'Gained practical knowledge in full-stack web workflows, MySQL database integration, agile sprints, and software development practices.',
     },
 ];
 
 export default internships;
+

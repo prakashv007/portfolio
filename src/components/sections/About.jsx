@@ -2,10 +2,10 @@ import Container from '../layout/Container';
 import SectionTitle from '../ui/SectionTitle';
 
 const highlights = [
-    { icon: 'bar_chart', value: '5+', label: 'Analytics\nProjects' },
-    { icon: 'query_stats', value: '3+', label: 'BI Dashboards\nBuilt' },
-    { icon: 'school', value: '8.25', label: 'Current\nCGPA' },
-    { icon: 'rocket_launch', value: '2+', label: 'Professional\nInternships' },
+    { icon: 'code', value: 'Core Java', label: 'OOP & Clean\nArchitecture' },
+    { icon: 'terminal', value: '2+', label: 'Java Console\nApplications' },
+    { icon: 'school', value: '8.28', label: 'Current CGPA\n(6th Semester)' },
+    { icon: 'work_history', value: '3', label: 'Industry\nInternships' },
 ];
 
 const About = () => {
@@ -19,22 +19,21 @@ const About = () => {
                 <div className="about__grid">
                     <div className="about__text">
                         <p>
-                            I am a <strong>B.Tech Information Technology</strong> student (2023–2027) with a strong
-                            passion for Data Analytics.
+                            I am an aspiring <strong>Java Developer</strong> and <strong>B.Tech Information Technology</strong> student
+                            (2023–2027) with a solid foundation in <strong>Core Java, Object-Oriented Programming (OOP), and SQL</strong>.
                         </p>
                         <p>
-                            I enjoy working with data — cleaning it, analyzing patterns, building dashboards, and
-                            extracting insights that support better decision-making. I have hands-on experience using
-                            <strong> Excel, SQL fundamentals, Python basics, and Power BI</strong> for data analysis
-                            projects.
+                            I enjoy building structured, reliable software—applying OOP principles across clean class architectures,
+                            implementing custom exception handling to prevent runtime failures, and working with Java collections.
+                            My recent projects include a real-world modeled <strong>Loan Eligibility & Risk Scoring Engine</strong> and a console-based <strong>Stock Trading Platform</strong>.
                         </p>
                         <p>
-                            Alongside analytics, I have a technical foundation in web development, which helps me
-                            understand systems and data flow more effectively.
+                            Complementing my Java skills, I have hands-on experience with <strong>SQL (MySQL), full-stack web development (React.js, Node.js), and data analytics</strong>,
+                            giving me a well-rounded and practical perspective on end-to-end system design.
                         </p>
                         <p>
-                            My goal is to start my career as a <strong>Data Analyst by 2026</strong> and contribute to
-                            data-driven decision-making in a growth-oriented organization.
+                            My goal is to launch my career as a <strong>Java Developer</strong> and contribute to developing high-performance,
+                            scalable software in a growth-oriented organization.
                         </p>
                     </div>
 
