@@ -52,19 +52,6 @@ const projects = [
             live: 'https://digi-drive-ten.vercel.app/',
         },
     },
-    {
-        id: 5,
-        title: 'Loan Eligibility & Risk Scoring Engine',
-        badge: 'Core Java & OOP Project',
-        thumbBg: 'linear-gradient(135deg, #0f172a 0%, #1e3a8a 50%, #3b82f6 100%)',
-        placeholderLabel: '☕ Loan Risk Scoring Engine',
-        description:
-            'Designed and developed a console-based Java application that evaluates loan applicants using credit score, debt-to-income ratio, employment type, and age. Applied Object-Oriented Programming across five classes (Applicant, LoanProduct, RiskEngine, EligibilityCalculator, LoanDecision) with custom exception handling and Indian lending benchmarks.',
-        tools: ['Core Java', 'OOP Design', 'Custom Exceptions', 'Lending Logic'],
-        links: {
-            github: 'https://github.com/prakashv007',
-        },
-    },
 ];
 
 export default projects;
