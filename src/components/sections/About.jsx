@@ -2,8 +2,8 @@ import Container from '../layout/Container';
 import SectionTitle from '../ui/SectionTitle';
 
 const highlights = [
-    { icon: 'code', value: 'Core Java', label: 'OOP & Clean\nArchitecture' },
-    { icon: 'terminal', value: '2+', label: 'Java Console\nApplications' },
+    { icon: 'analytics', value: '3+', label: 'Data Analytics\nProjects' },
+    { icon: 'query_stats', value: '82%', label: 'Churn Model\nRecall (7K+ Rows)' },
     { icon: 'school', value: '8.28', label: 'Current CGPA\n(6th Semester)' },
     { icon: 'work_history', value: '3', label: 'Industry\nInternships' },
 ];
@@ -19,21 +19,20 @@ const About = () => {
                 <div className="about__grid">
                     <div className="about__text">
                         <p>
-                            I am an aspiring <strong>Java Developer</strong> and <strong>B.Tech Information Technology</strong> student
-                            (2023–2027) with a solid foundation in <strong>Core Java, Object-Oriented Programming (OOP), and SQL</strong>.
+                            I am a final-year <strong>B.Tech Information Technology</strong> student (2023–2027) at
+                            Anjalai Ammal Mahalingam Engineering College, aspiring to build a career as a <strong>Data Analyst</strong>.
                         </p>
                         <p>
-                            I enjoy building structured, reliable software—applying OOP principles across clean class architectures,
-                            implementing custom exception handling to prevent runtime failures, and working with Java collections.
-                            My recent projects include a real-world modeled <strong>Loan Eligibility & Risk Scoring Engine</strong> and a console-based <strong>Stock Trading Platform</strong>.
+                            I have hands-on experience with <strong>SQL, Python (Pandas, NumPy, Matplotlib, Seaborn), Microsoft Excel, Power BI, and IBM Cognos Analytics</strong> through
+                            end-to-end analytics projects and internship experience. I developed a <strong>Customer Churn Prediction</strong> model achieving <strong>82% recall</strong> across 7,043 customer records,
+                            analyzed <strong>SpicePot Restaurant Chain</strong> performance across 25+ outlets ($242K revenue, 8.7% growth), and built a <strong>Zomato Restaurant Market Analysis Dashboard</strong> in Power BI.
                         </p>
                         <p>
-                            Complementing my Java skills, I have hands-on experience with <strong>SQL (MySQL), full-stack web development (React.js, Node.js), and data analytics</strong>,
-                            giving me a well-rounded and practical perspective on end-to-end system design.
+                            I have also completed the <strong>Deloitte / Forage Data Analytics Job Simulation</strong> and Google Data Analytics coursework,
+                            strengthening my skills in data cleaning, ETL, exploratory data analysis, and KPI dashboard design.
                         </p>
                         <p>
-                            My goal is to launch my career as a <strong>Java Developer</strong> and contribute to developing high-performance,
-                            scalable software in a growth-oriented organization.
+                            My goal is to launch my career as a <strong>Data Analyst</strong> and help organizations make data-driven decisions through clear, actionable insights.
                         </p>
                     </div>
 
